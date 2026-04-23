@@ -1,0 +1,236 @@
+[{
+  "_id": {
+    "$oid": "69e6619358653643bf080bbc"
+  },
+  "title": "Тиймбилдинг в планината",
+  "eventType": "group",
+  "organizer": "Иван Иванов",
+  "date": {
+    "$date": "2026-05-15T10:00:00.000Z"
+  },
+  "location": {
+    "city": "Банско",
+    "address": "Хижа Вихрен"
+  },
+  "attendees": [
+    {
+      "name": "Петър Петров",
+      "email": "pesho@abv.bg",
+      "status": "confirmed"
+    },
+    {
+      "name": "Мария Попова",
+      "email": "maria@gmail.com",
+      "status": "pending"
+    }
+  ],
+  "description": "Тридневен поход с екипа."
+},
+{
+  "_id": {
+    "$oid": "69e6628258653643bf080bbe"
+  },
+  "title": "Зъболекар",
+  "eventType": "personal",
+  "organizer": "Иван Иванов",
+  "date": {
+    "$date": "2026-04-25T14:30:00.000Z"
+  },
+  "location": {
+    "city": "София",
+    "address": "ул. Здраве 10"
+  },
+  "attendees": [],
+  "description": "Годишен преглед"
+},
+{
+  "_id": {
+    "$oid": "69e6628258653643bf080bbf"
+  },
+  "title": "Уеб Конференция",
+  "eventType": "group",
+  "organizer": "Иван Иванов",
+  "date": {
+    "$date": "2026-05-20T09:00:00.000Z"
+  },
+  "location": {
+    "city": "София",
+    "address": "НДК"
+  },
+  "attendees": [
+    {
+      "name": "Георги Димитров",
+      "email": "gogo@test.com",
+      "status": "confirmed"
+    },
+    {
+      "name": "Елена Петрова",
+      "email": "eli@abv.bg",
+      "status": "confirmed"
+    }
+  ],
+  "description": "Годишна IT конференция"
+},
+{
+  "_id": {
+    "$oid": "69e6628258653643bf080bc0"
+  },
+  "title": "Рожден ден на Мария",
+  "eventType": "group",
+  "organizer": "Мария Попова",
+  "date": {
+    "$date": "2026-06-10T19:00:00.000Z"
+  },
+  "location": {
+    "city": "Пловдив",
+    "address": "Ресторант Ривиера"
+  },
+  "attendees": [
+    {
+      "name": "Иван Иванов",
+      "email": "ivan@gmail.com",
+      "status": "pending"
+    }
+  ],
+  "description": "Празнуване на 25-ти рожден ден"
+},
+{
+  "_id": {
+    "$oid": "69e6628258653643bf080bc1"
+  },
+  "title": "Тренировка по тенис",
+  "eventType": "personal",
+  "organizer": "Иван Иванов",
+  "date": {
+    "$date": "2026-05-05T18:00:00.000Z"
+  },
+  "location": {
+    "city": "Банско",
+    "address": "Тенис клуб"
+  },
+  "attendees": [],
+  "description": "Урок с треньор"
+},
+{
+  "_id": {
+    "$oid": "69e6bbc658653643bf080bc3"
+  },
+  "title": "Сватбата на Петър и Елена",
+  "eventType": "group",
+  "organizer": "Петър Петров",
+  "date": {
+    "$date": "2026-07-12T16:00:00.000Z"
+  },
+  "location": {
+    "city": "Варна",
+    "address": "Ресторант Морска звезда"
+  },
+  "attendees": [
+    {
+      "name": "Иван Иванов",
+      "email": "ivan@gmail.com",
+      "status": "confirmed"
+    },
+    {
+      "name": "Мария Попова",
+      "email": "maria@gmail.com",
+      "status": "confirmed"
+    },
+    {
+      "name": "Георги Димитров",
+      "email": "gogo@test.com",
+      "status": "pending"
+    }
+  ],
+  "description": "Сватбено тържество на плажа."
+},
+{
+  "_id": {
+    "$oid": "69e6bbc658653643bf080bc4"
+  },
+  "title": "Концерт на открито",
+  "eventType": "group",
+  "organizer": "Община Бургас",
+  "date": {
+    "$date": "2026-08-05T20:00:00.000Z"
+  },
+  "location": {
+    "city": "Бургас",
+    "address": "Летен театър"
+  },
+  "attendees": [
+    {
+      "name": "Мария Попова",
+      "email": "maria@gmail.com",
+      "status": "confirmed"
+    }
+  ],
+  "description": "Летен рок концерт."
+},
+{
+  "_id": {
+    "$oid": "69e6bbc658653643bf080bc5"
+  },
+  "title": "Бизнес обяд с клиент",
+  "eventType": "personal",
+  "organizer": "Иван Иванов",
+  "date": {
+    "$date": "2026-06-15T12:30:00.000Z"
+  },
+  "location": {
+    "city": "София",
+    "address": "Ресторант Капитан Кук"
+  },
+  "attendees": [],
+  "description": "Обсъждане на новия договор."
+},
+{
+  "_id": {
+    "$oid": "69e6bbc658653643bf080bc6"
+  },
+  "title": "Хакатон 2026",
+  "eventType": "group",
+  "organizer": "Tech Hub Sofia",
+  "date": {
+    "$date": "2026-11-20T09:00:00.000Z"
+  },
+  "location": {
+    "city": "София",
+    "address": "София Тех Парк"
+  },
+  "attendees": [
+    {
+      "name": "Георги Димитров",
+      "email": "gogo@test.com",
+      "status": "confirmed"
+    },
+    {
+      "name": "Елена Петрова",
+      "email": "eli@abv.bg",
+      "status": "pending"
+    },
+    {
+      "name": "Димитър Тодоров",
+      "email": "mitko@test.bg",
+      "status": "declined"
+    }
+  ],
+  "description": "48-часово програмиране."
+},
+{
+  "_id": {
+    "$oid": "69e6bbc658653643bf080bc7"
+  },
+  "title": "Автосервиз",
+  "eventType": "personal",
+  "organizer": "Мария Попова",
+  "date": {
+    "$date": "2026-05-28T08:30:00.000Z"
+  },
+  "location": {
+    "city": "Пловдив",
+    "address": "Сервиз Ауто"
+  },
+  "attendees": [],
+  "description": "Смяна на масло и филтри."
+}]
